@@ -12,7 +12,7 @@ disallowed-tools: Edit, NotebookEdit
 
 An **audit of every word a product shows** — website pages, help articles, app and admin screens, forms, buttons, errors, dialogs, empty states, notifications and the emails it sends — for an app or a specific diff/PR. Each finding is verified against the real string before it lands in a phase-aware, scored report at `_reports/site-content-audit.md`.
 
-> **Self-contained** — every check is spelled out below, so it runs with no other skill installed. It mirrors **`product-copy`** and the words side of **`emails`**, which are the fix targets when installed. The project's voice is the yardstick: this audit reports where copy departs from the voice, word list and banned words the project records, and never imposes a voice of its own.
+> **Self-contained** — every check is spelled out below, so it runs with no other skill installed. It mirrors **`product-copy`** and the words side of **`email-copy`**, which are the fix targets when installed. The project's voice is the yardstick: this audit reports where copy departs from the voice, word list and banned words the project records, and never imposes a voice of its own.
 
 ## Project specifics first
 

@@ -130,7 +130,7 @@ Plugins are saved to your account, so they work in chat on mobile too. To get th
 | `feature-flags`       | Turn features on and off without a deploy, with a safe default for each                                         | Adaptable  |
 | `maintenance-mode`    | Take the app offline with one switch, while the admin app that turns it off stays reachable                     | Adaptable  |
 | `transactional-email` | Send email from the API that reaches the inbox, with signed domains, retries, bounce handling and unsubscribe   | Any stack  |
-| `emails`              | Write the words of an email the product sends: sender, subject, preview text and one clear action               | Any stack  |
+| `email-copy`          | Write the words of an email the product sends: sender, subject, preview text and one clear action               | Any stack  |
 | `webhook-delivery`    | Send signed webhooks to your customers' systems, retried for days, with a delivery log                          | Any stack  |
 
 ## Official skills

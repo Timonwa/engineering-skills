@@ -6,7 +6,7 @@ description: >-
 
 # Transactional email
 
-The API sends every email the product owes someone — a receipt, a sign-in link, an alert — through the project's own provider, from code that can be tested and previewed. A send never decides whether the work that caused it succeeds, never reaches an address that bounced or complained, and never goes twice. What the email says is `emails`'; this skill is how it gets there.
+The API sends every email the product owes someone — a receipt, a sign-in link, an alert — through the project's own provider, from code that can be tested and previewed. A send never decides whether the work that caused it succeeds, never reaches an address that bounced or complained, and never goes twice. What the email says is `email-copy`'; this skill is how it gets there.
 
 ## Project specifics first
 
@@ -94,4 +94,4 @@ From [Gmail's sender guidelines](https://support.google.com/a/answer/81126) and 
 
 **This skill sets the rules and never writes an audit report.** An audit of this area is `/api-audit` and `/site-content-audit`, each written from its own template. Run it rather than writing a report from here.
 
-Auth links and which emails auth sends `auth` · per-recipient budgets `rate-limiting` · claims `redis` · provider webhooks `api-architecture` · tokens and per-tier constants `env` · the safe URL schema `schemas-and-contracts` · the fetch mock `testing` · email accessibility `web-accessibility` · what the email says `emails` · its voice `product-copy`.
+Auth links and which emails auth sends `auth` · per-recipient budgets `rate-limiting` · claims `redis` · provider webhooks `api-architecture` · tokens and per-tier constants `env` · the safe URL schema `schemas-and-contracts` · the fetch mock `testing` · email accessibility `web-accessibility` · what the email says `email-copy` · its voice `product-copy`.

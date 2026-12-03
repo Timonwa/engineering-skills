@@ -6,7 +6,7 @@ description: >-
 
 # Copywriting
 
-Every word a product shows: website pages, help articles, app and admin screens, forms, buttons, errors, dialogs, empty states and notifications. Copy is part of the experience — clear, specific and accessible, in one recognisable voice. If people have to stop and work out what the words mean, the copy has failed. Emails follow `emails` as well.
+Every word a product shows: website pages, help articles, app and admin screens, forms, buttons, errors, dialogs, empty states and notifications. Copy is part of the experience — clear, specific and accessible, in one recognisable voice. If people have to stop and work out what the words mean, the copy has failed. Emails follow `email-copy` as well.
 
 ## Project specifics first
 
@@ -112,4 +112,4 @@ Even a one-language product writes copy that won't break when another arrives: s
 
 **This skill sets the rules and never writes an audit report.** An audit of this area is `/site-content-audit`, written from its own template. Run it rather than writing a report from here.
 
-Emails `emails` · visual identity `design-system` · logos `logos-and-icons` · accessible names and errors in markup `web-accessibility`, `semantic-html` · form errors in code `schemas-and-contracts` · page titles and metadata `site-seo-aeo-geo` · shared components take their copy through props `reusables`.
+Emails `email-copy` · visual identity `design-system` · logos `logos-and-icons` · accessible names and errors in markup `web-accessibility`, `semantic-html` · form errors in code `schemas-and-contracts` · page titles and metadata `site-seo-aeo-geo` · shared components take their copy through props `reusables`.

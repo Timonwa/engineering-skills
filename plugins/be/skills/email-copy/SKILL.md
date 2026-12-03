@@ -1,5 +1,5 @@
 ---
-name: emails
+name: email-copy
 description: >-
   Writing and reviewing the transactional emails a product sends — sign-in and security, receipts, alerts and reminders — so each is opened, understood and acted on: one job and one action, a recognisable sender, the subject, preheader and first sentence, what happened then what to do, security and money emails, phishing-safe links, accessible structure, and a review process. Use when writing or reviewing an email's words; sending it is `transactional-email`'s.
 ---
