@@ -57,7 +57,7 @@ export default config;
 - **Providers as global decorators** — theme, link provider, anything a component's hooks need — so no story wraps itself. **A router decorator** supplies the apps' link component, and `parameters.nextjs.appDirectory: true` lets components that use `next/navigation` render.
 - **Dark mode from a toolbar global**, which a decorator turns into the same class or attribute the apps set on `<html>`. The backgrounds tool is disabled (`backgrounds: { disable: true }`): it paints over the token model. A story never exists just to show dark mode.
 - **`tags: ["autodocs"]`** globally, so every component gets a docs page.
-- **Accessibility fails from day one:** `parameters: { a11y: { test: "error" } }`. Never turn an axe rule off or mark a story `"todo"` to get green — fix the component, or wrap a third-party one so the wrapper passes (`accessibility`).
+- **Accessibility fails from day one:** `parameters: { a11y: { test: "error" } }`. Never turn an axe rule off or mark a story `"todo"` to get green — fix the component, or wrap a third-party one so the wrapper passes (`web-accessibility`).
 - **Modules that do I/O are mocked once**, with `sb.mock(import("…"))` in the preview — a session read, a server action, an analytics call — never workspace logic or pure dependencies (`testing`). The path is relative to the preview file and includes the extension (`sb.mock(import("../src/lib/session.ts"))`); an alias or subpath import (`@/lib/session.ts`, `#lib/session`) doesn't work. Next.js's own modules are mocked through the framework: `@storybook/nextjs-vite/headers.mock`, `cache.mock`, `navigation.mock` and `router.mock`.
 
 ## Stories as tests

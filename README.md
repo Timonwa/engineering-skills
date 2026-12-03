@@ -98,14 +98,14 @@ Plugins are saved to your account, so they work in chat on mobile too. To get th
 | `nextjs`            | Write Next.js 16 App Router code: server and client components, caching, Server Actions and streaming     | This stack |
 | `react`             | Write React 19 components and hooks without needless effects or hand-written memoisation                  | Adaptable  |
 | `semantic-html`     | Build markup on the right element: headings, lists, tables, forms, links and buttons                      | Any stack  |
-| `accessibility`     | Make UI meet WCAG 2.2 AA: contrast in both themes, keyboard use, focus, labels and errors people see      | Any stack  |
+| `web-accessibility` | Make UI meet WCAG 2.2 AA: contrast in both themes, keyboard use, focus, labels and errors people see      | Any stack  |
 | `tailwind`          | Set up Tailwind CSS v4 with design tokens and dark mode                                                   | This stack |
 | `design-system`     | Add a component, token or variant to a shared design system, and keep screens consistent                  | Adaptable  |
 | `reusables`         | Build a shared component, hook or helper that each page sets up through its props                         | Adaptable  |
 | `frontend-design`   | Make a page or component look designed with the tokens you have: hierarchy, type, colour, spacing, motion | Any stack  |
 | `storybook`         | Set up Storybook 10 and write stories that also run as tests                                              | This stack |
-| `seo-aeo-geo`       | Help people find your pages through Google and AI tools like ChatGPT, with metadata and structured data   | Any stack  |
-| `copywriting`       | Write buttons, forms, errors, empty states and page copy in your product's own voice                      | Any stack  |
+| `site-seo-aeo-geo`  | Help people find your pages through Google and AI tools like ChatGPT, with metadata and structured data   | Any stack  |
+| `product-copy`      | Write buttons, forms, errors, empty states and page copy in your product's own voice                      | Any stack  |
 | `frontend-security` | Protect the browser side from XSS, with security headers, a Content Security Policy and safe scripts      | Any stack  |
 | `cookie-consent`    | Add a cookie banner where accepting and rejecting are equally easy, and nothing optional loads before     | Any stack  |
 | `logos-and-icons`   | Make the favicon set, app icons and logo files, with the right sizes and safe zones                       | Any stack  |
@@ -167,7 +167,7 @@ The rest of each maker's set is left out. Some of those skills work against thes
 | `/performance-audit`    | Find what slows a page down: images, bundle size, fonts, streaming and caching               | This stack |
 | `/seo-aeo-geo-audit`    | Check that search engines and AI tools can find, read and cite your public pages             | Any stack  |
 | `/storybook-audit`      | Find shared components with no story, and stories that don't test what they show             | This stack |
-| `/content-audit`        | Check UI and email copy against your product's voice and word list                           | Any stack  |
+| `/site-content-audit`   | Check UI and email copy against your product's voice and word list                           | Any stack  |
 | `/api-audit`            | Check every route is built the same safe way: order of checks, validation, limits and errors | Adaptable  |
 | `/access-control-audit` | Find routes and actions where someone could reach data that isn't theirs                     | Adaptable  |
 | `/firestore-audit`      | Check Firestore reads, writes, indexes, rules and backups for safety and cost                | This stack |

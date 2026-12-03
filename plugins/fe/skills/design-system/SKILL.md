@@ -49,7 +49,7 @@ Each tier composes from the tiers below it — any of them, directly (a block ma
 
 ## Colour that means something
 
-- **Status colours are their own roles** — success, warning, danger, info — each with a text and a surface value that pass contrast in both modes (`accessibility`).
+- **Status colours are their own roles** — success, warning, danger, info — each with a text and a surface value that pass contrast in both modes (`web-accessibility`).
 - **Accent colours are never statuses.** A decorative accent that happens to be green never says "done"; a reader learns the system's meanings from consistency.
 - **Colour is never the only signal:** a status also carries an icon or text.
 
@@ -62,7 +62,7 @@ The brand's look — palette, type, logo, imagery and motion personality — is 
 - **Imagery** follows the project's recorded style — what photos show, illustration style, treatment — so marketing and product read as one brand.
 - **Distinctive, not default:** the system commits to a point of view (`frontend-design`).
 
-Voice and UI copy are `copywriting`'s, from the project's brand voice and word list.
+Voice and UI copy are `product-copy`'s, from the project's brand voice and word list.
 
 ## What earns a place
 
@@ -77,7 +77,7 @@ Recurrence is the test: the second use promotes a one-off, never the first guess
 
 ## Adding and retiring
 
-- **Adding:** name it (`naming`) → add it to the shared layer → its story in the same change, with a keyboard story and a passing axe check for anything interactive (`storybook`, `accessibility`) → consume it. A change to the shared layer is reviewed by whoever owns the system and recorded in its changelog, so consumers see what changed.
+- **Adding:** name it (`naming`) → add it to the shared layer → its story in the same change, with a keyboard story and a passing axe check for anything interactive (`storybook`, `web-accessibility`) → consume it. A change to the shared layer is reviewed by whoever owns the system and recorded in its changelog, so consumers see what changed.
 - **Retiring:** deprecate, migrate, then remove — mark it `@deprecated` with its replacement, move every consumer, and delete it once nothing uses it. Removing or renaming a shared component is a breaking change, made with every consuming app in one change.
 
 ## Drift
@@ -93,4 +93,4 @@ The signs: literal values in feature code, two components doing one job, off-sca
 
 **This skill sets the rules and never writes an audit report.** An audit of this area is `/frontend-audit` and `/storybook-audit`, each written from its own template. Run it rather than writing a report from here.
 
-Tokens and CSS `tailwind` · building one component `reusables` · visual quality `frontend-design` · where `src/ui/` sits in an app `code-structure` · stories `storybook` · contrast and status signals `accessibility` · logo files `logos-and-icons` · names `naming`.
+Tokens and CSS `tailwind` · building one component `reusables` · visual quality `frontend-design` · where `src/ui/` sits in an app `code-structure` · stories `storybook` · contrast and status signals `web-accessibility` · logo files `logos-and-icons` · names `naming`.

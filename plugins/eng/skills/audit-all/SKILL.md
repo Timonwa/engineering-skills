@@ -39,7 +39,7 @@ Each is its own command, in the set that owns its domain. Run only the ones inst
 | `accessibility-audit` · `frontend-audit` · `performance-audit` | `fe`  | there's browser UI                                                                                               |
 | `seo-aeo-geo-audit`                                            | `fe`  | an app is public and meant to be found                                                                           |
 | `storybook-audit`                                              | `fe`  | Storybook is configured                                                                                          |
-| `content-audit`                                                | `fe`  | there's user-facing copy — pages, help articles, UI strings — or email templates                                 |
+| `site-content-audit`                                           | `fe`  | there's user-facing copy — pages, help articles, UI strings — or email templates                                 |
 | `api-audit` · `access-control-audit`                           | `be`  | there's an API or route-handler layer                                                                            |
 | `firestore-audit`                                              | `be`  | Firestore is used — rules, indexes or Admin SDK queries                                                          |
 | `redis-audit`                                                  | `be`  | Redis is used                                                                                                    |

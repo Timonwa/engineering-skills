@@ -49,7 +49,7 @@ Read every changed line, then look at it from each angle. On a diff over a few h
    - security rules and indexes that must deploy before the code that needs them, and a worker or another app that reads the same data;
    - a new env value or secret that every tier needs before the deploy (`env`).
 5. **The intent** — does the change do what its issue or spec asked, all of it, and nothing it shouldn't?
-6. **The project's rules** — structure, naming, data and caching, API and auth, styling and the design system, as `AGENTS.md`, its guides and the house skills (`code-structure`, `naming`, `api-architecture`, `nextjs`, `design-system`) state them. Changed UI is checked for `accessibility` too: labels, keyboard use, focus, contrast.
+6. **The project's rules** — structure, naming, data and caching, API and auth, styling and the design system, as `AGENTS.md`, its guides and the house skills (`code-structure`, `naming`, `api-architecture`, `nextjs`, `design-system`) state them. Changed UI is checked for `web-accessibility` too: labels, keyboard use, focus, contrast.
 7. **Reuse** — new helpers, hooks, schemas and constants checked against the project's packages (including the house packages it uses) and its own `lib/`. Name what it duplicates.
 8. **Security** — secrets reaching the client, input that skips validation, a missing guard or ownership check, unsafe HTML, an open redirect (`frontend-security`, `backend-security`, `access-control`).
 9. **Performance and operations** — a query or call inside a loop, an unbounded list, a client bundle that grew, work on the request path that belongs in a queue; and whether a failure here would show in the logs and alerts.

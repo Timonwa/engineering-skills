@@ -113,13 +113,13 @@ export const ClosesOnEscape: Story = {
 ```
 
 - **`play` takes `canvas` and `userEvent` from its context**; `screen` reaches what renders outside the story, like a dialog's portal.
-- **A keyboard story for every interactive component**: reach it with Tab, operate it with the keys its pattern defines (Enter, Space, arrows, Escape), and assert where focus goes (`accessibility`).
+- **A keyboard story for every interactive component**: reach it with Tab, operate it with the keys its pattern defines (Enter, Space, arrows, Escape), and assert where focus goes (`web-accessibility`).
 - **Assert behaviour, never markup.** Query by role, label or text, the way a person finds things; assert what they'd notice — a callback fired, focus moved, text appeared. Never assert a tag name, a class, a landmark or a hard-coded structure: the test then breaks on a refactor that changes nothing a person sees, and passes when the behaviour is wrong.
 - **One behaviour per interaction story**, named for it (`ClosesOnEscape`, `SubmitsTheForm`). A story that exists only to test is hidden from the sidebar and the docs page with `tags: ["!dev", "!autodocs"]`; it still runs.
 
 ## Accessibility
 
-Axe runs on every story and fails the run ([references/setup.md](references/setup.md)). Fix the component; never switch a rule off or mark the story `"todo"` to make it pass. A violation in a third-party component is fixed in the copy the project owns, or the component is wrapped so the wrapper passes (`accessibility`).
+Axe runs on every story and fails the run ([references/setup.md](references/setup.md)). Fix the component; never switch a rule off or mark the story `"todo"` to make it pass. A violation in a third-party component is fixed in the copy the project owns, or the component is wrapped so the wrapper passes (`web-accessibility`).
 
 ## Data and dependencies
 
@@ -138,4 +138,4 @@ Axe runs on every story and fails the run ([references/setup.md](references/setu
 
 **This skill sets the rules and never writes an audit report.** An audit of this area is `/storybook-audit`, written from its own template. Run it rather than writing a report from here.
 
-Stories as the UI tests `testing` · tiers `design-system` · keyboard patterns and axe `accessibility` · building the component `reusables` · tokens and CSS `tailwind` · file and story names `naming` · catalog and versions `monorepo` · CI and hosting `devops` · the audit `storybook-audit`.
+Stories as the UI tests `testing` · tiers `design-system` · keyboard patterns and axe `web-accessibility` · building the component `reusables` · tokens and CSS `tailwind` · file and story names `naming` · catalog and versions `monorepo` · CI and hosting `devops` · the audit `storybook-audit`.

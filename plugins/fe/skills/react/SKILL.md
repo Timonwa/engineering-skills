@@ -61,7 +61,7 @@ Before applying this skill, read the project's root `AGENTS.md`, the `AGENTS.md`
 - **`ref` is a prop.** No `forwardRef` in new code. A ref callback may return a cleanup, called when the element leaves.
 - **`<Activity mode="hidden">`** keeps a tab or a panel's state while it's out of view, and pre-renders the one likely next, instead of unmounting and remounting it. Hiding destroys its Effects, so every effect inside cleans up.
 - **`<Context value>`** is the provider; `.Provider` is legacy. In 19.3 a `<Context>` also renders in Server Components.
-- **`<ViewTransition>`** (stable in 19.3) animates an element entering, leaving or moving with the browser's View Transitions; `addTransitionType` names the kind of change, so a forward and a back navigation can animate differently. Motion follows `prefers-reduced-motion` (`accessibility`).
+- **`<ViewTransition>`** (stable in 19.3) animates an element entering, leaving or moving with the browser's View Transitions; `addTransitionType` names the kind of change, so a forward and a back navigation can animate differently. Motion follows `prefers-reduced-motion` (`web-accessibility`).
 - **A ref on a `<Fragment>`** (19.3) reaches its children as a group — to focus the first one or observe them — without a wrapper element.
 - **Document metadata** may render inside components in plain React; in Next.js it goes through the Metadata API (`nextjs`).
 
@@ -99,4 +99,4 @@ State someone would want to share, refresh or go Back to lives in the search par
 
 **This skill sets the rules and never writes an audit report.** An audit of this area is `/frontend-audit` and `/performance-audit`, each written from its own template. Run it rather than writing a report from here.
 
-Designing a reusable component or hook `reusables` · server and client boundary, data, caching, Server Actions and the compiler setting `nextjs` · form schemas and field errors `schemas-and-contracts` · markup `semantic-html` · keyboard and focus `accessibility` · types `typescript` · names `naming` · component tests `testing` · the audit `frontend-audit`.
+Designing a reusable component or hook `reusables` · server and client boundary, data, caching, Server Actions and the compiler setting `nextjs` · form schemas and field errors `schemas-and-contracts` · markup `semantic-html` · keyboard and focus `web-accessibility` · types `typescript` · names `naming` · component tests `testing` · the audit `frontend-audit`.

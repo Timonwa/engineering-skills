@@ -34,7 +34,7 @@ Before applying this skill, read the project's root `AGENTS.md`, the `AGENTS.md`
 3. **`@theme inline`** exposes the roles as utilities (`--color-surface: var(--surface)`). `inline` writes the variable reference into each utility, so a role overridden on `[data-mode]` or inside one section flows through; without it the value resolves where the theme variable is defined and the override is lost. `@theme static` emits every variable even when unused, for code that reads them.
 
 - **Components use roles only.** A palette step in a component (`bg-jade-600`) is drift; the exceptions — brand artwork — are listed in the project's docs.
-- **Hex or OKLCH, consistently.** OKLCH's lightness is perceptual, which makes ramps and dark variants easier to step; either way, every text and surface pair passes contrast in both modes (`accessibility`).
+- **Hex or OKLCH, consistently.** OKLCH's lightness is perceptual, which makes ramps and dark variants easier to step; either way, every text and surface pair passes contrast in both modes (`web-accessibility`).
 - **Tokens shared with design tools** are sourced once in the Design Tokens format (DTCG, `$value` and `$type` in JSON) and generated into these files, so the CSS and the design file can't disagree.
 
 ## Dark mode
@@ -52,7 +52,7 @@ Before applying this skill, read the project's root `AGENTS.md`, the `AGENTS.md`
 - **`@utility` for a reusable low-level rule**, so it takes variants (`hover:`, `md:`) like a built-in; functional utilities read their value with `--value()`. **`@layer components`** only for repeated arrangement that isn't a component — anything with props or state is a component (`reusables`).
 - **`@reference` the entry** before `@apply` or `@variant` in a CSS module or a `<style>` block, which compiles separately. Read theme values as CSS variables (`var(--color-primary)`); `theme()` is deprecated.
 - **Mobile first**, one breakpoint per component where possible; **container queries** (`@container`, `@md:`) for a component that can't know how wide its slot is.
-- **Motion respects the OS:** `motion-safe:` on decorative animation, or `motion-reduce:` to stop it (`accessibility`).
+- **Motion respects the OS:** `motion-safe:` on decorative animation, or `motion-reduce:` to stop it (`web-accessibility`).
 
 ## Fonts
 
@@ -71,4 +71,4 @@ Run `npx @tailwindcss/upgrade` (Node 20+) on a branch, then check by hand: `them
 
 **This skill sets the rules and never writes an audit report.** An audit of this area is `/frontend-audit`, written from its own template. Run it rather than writing a report from here.
 
-Governance, tiers and when something earns a token `design-system` · visual quality `frontend-design` · building one component `reusables` · contrast and motion `accessibility` · documenting tokens as stories `storybook` · class and token names `naming`.
+Governance, tiers and when something earns a token `design-system` · visual quality `frontend-design` · building one component `reusables` · contrast and motion `web-accessibility` · documenting tokens as stories `storybook` · class and token names `naming`.

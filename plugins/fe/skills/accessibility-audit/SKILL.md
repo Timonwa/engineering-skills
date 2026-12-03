@@ -12,7 +12,7 @@ disallowed-tools: Edit, NotebookEdit
 
 A **red-team accessibility audit** of an app or a specific diff/PR. It is **self-contained** — every check is spelled out inline, so it runs a full review with zero other skills installed — and each finding is verified against the real code before it lands in a phase-aware, scored report at `_reports/accessibility-audit.md`.
 
-> **Self-contained** — every check is spelled out below, so it runs with no other skill installed. It mirrors **`accessibility`** and **`semantic-html`**, which are the fix targets when installed. Each check names its WCAG 2.2 success criterion; a check marked **house rule** goes beyond WCAG and is reported as LOW, never as a WCAG failure.
+> **Self-contained** — every check is spelled out below, so it runs with no other skill installed. It mirrors **`web-accessibility`** and **`semantic-html`**, which are the fix targets when installed. Each check names its WCAG 2.2 success criterion; a check marked **house rule** goes beyond WCAG and is reported as LOW, never as a WCAG failure.
 
 ## Project specifics first
 
@@ -102,7 +102,7 @@ Every run produces two things:
 
 ## Checklist
 
-Audit the **rendered** page where possible — the accessibility tree, a keyboard-only pass, contrast, 200% zoom and 320px reflow, a screen reader (VoiceOver, NVDA, TalkBack) — and the source. Automated checks (axe, `jsx-a11y`) catch only part of WCAG; the manual passes find the rest. `accessibility` and `semantic-html` are the fix targets if installed, with runnable browser snippets.
+Audit the **rendered** page where possible — the accessibility tree, a keyboard-only pass, contrast, 200% zoom and 320px reflow, a screen reader (VoiceOver, NVDA, TalkBack) — and the source. Automated checks (axe, `jsx-a11y`) catch only part of WCAG; the manual passes find the rest. `web-accessibility` and `semantic-html` are the fix targets if installed, with runnable browser snippets.
 
 ### Perceivable
 

@@ -73,7 +73,7 @@ The house model is **Cache Components** (`cacheComponents: true`): a page is a s
 
 ## Metadata
 
-- **`metadata`** for static values, **`generateMetadata`** when they depend on data, sharing the page's read through `cache()`. What goes in them is `seo-aeo-geo`'s; the metadata files (`opengraph-image`, `sitemap`, `robots`) are `code-structure`'s.
+- **`metadata`** for static values, **`generateMetadata`** when they depend on data, sharing the page's read through `cache()`. What goes in them is `site-seo-aeo-geo`'s; the metadata files (`opengraph-image`, `sitemap`, `robots`) are `code-structure`'s.
 - **`ImageResponse`** renders a flexbox subset of CSS (no grid) and only the fonts passed to it, fetched explicitly; keep its output deterministic so it caches.
 
 ## Errors and after the response
@@ -87,7 +87,7 @@ The house model is **Cache Components** (`cacheComponents: true`): a page is a s
 ## Navigation and images
 
 - **`next/image`** for content images, with a real `sizes`, and every external host listed in `images.remotePatterns`. `priority` is deprecated: the LCP image uses `loading="eager"` or `fetchPriority="high"` (rarely `preload`, never with them). A replaced image's URL changes with its version (`?v=`), and the action's re-render carries the new URL down (`image-handling`).
-- **The route announcer** reads `document.title`, then the `<h1>`, on every client navigation — so every page has a unique title — but it doesn't move focus; where focus lands is the project's call (`accessibility`).
+- **The route announcer** reads `document.title`, then the `<h1>`, on every client navigation — so every page has a unique title — but it doesn't move focus; where focus lands is the project's call (`web-accessibility`).
 - **`<Link>`** prefetches visible links; `prefetch={false}` for long lists.
 - **`generateStaticParams`** prerenders known values; under Cache Components it must return at least one, and `dynamicParams` isn't available.
 - **`useSearchParams`** needs a `<Suspense>` above it.
@@ -115,4 +115,4 @@ The house model is **Cache Components** (`cacheComponents: true`): a page is a s
 
 **This skill sets the rules and never writes an audit report.** An audit of this area is `/frontend-audit` and `/performance-audit`, each written from its own template. Run it rather than writing a report from here.
 
-Files and folders `code-structure` · React `react` · sessions and the current user `auth` · the API the app reads `api-architecture` · schemas and action results `schemas-and-contracts` · env `env` · headers and CSP `frontend-security` · metadata and OG images `seo-aeo-geo` · images `image-handling` · flags `feature-flags` · the audits `frontend-audit`, `performance-audit` · adopting Cache Components `next-cache-components-adoption`, tuning it `next-cache-components-optimizer`, partial prefetching `next-partial-prefetching-adoption`, checking a change in the running app `next-dev-loop` (all official).
+Files and folders `code-structure` · React `react` · sessions and the current user `auth` · the API the app reads `api-architecture` · schemas and action results `schemas-and-contracts` · env `env` · headers and CSP `frontend-security` · metadata and OG images `site-seo-aeo-geo` · images `image-handling` · flags `feature-flags` · the audits `frontend-audit`, `performance-audit` · adopting Cache Components `next-cache-components-adoption`, tuning it `next-cache-components-optimizer`, partial prefetching `next-partial-prefetching-adoption`, checking a change in the running app `next-dev-loop` (all official).

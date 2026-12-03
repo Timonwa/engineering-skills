@@ -43,7 +43,7 @@ Before applying this skill, read the project's root `AGENTS.md`, the `AGENTS.md`
 
 - **Ramps, not picks:** each hue is a full ramp in the tokens (OKLCH keeps steps even), with greys tinted towards the brand; call sites use semantic tokens (`foreground`, `muted`, `border`, `accent`), never shades (`tailwind`).
 - **Restraint:** one dominant brand colour, the neutrals, and status colours used only for their meaning. Accent colours are never statuses (`design-system`).
-- **Contrast** at least 4.5:1 for body text and 3:1 for large text, for the boundaries of controls, for focus indicators and for meaningful graphics (WCAG 1.4.3, 1.4.11). Meaning never rests on hue alone (`accessibility`).
+- **Contrast** at least 4.5:1 for body text and 3:1 for large text, for the boundaries of controls, for focus indicators and for meaningful graphics (WCAG 1.4.3, 1.4.11). Meaning never rests on hue alone (`web-accessibility`).
 - **Dark surfaces step lighter as they rise** — a card sits on a lighter surface than the page, a dialog lighter again — because shadows barely show on dark. Saturated accents are toned down for dark backgrounds.
 
 ## Charts
@@ -75,13 +75,13 @@ Before applying this skill, read the project's root `AGENTS.md`, the `AGENTS.md`
 - **Design every state**, not the happy path: default, hover, visible focus, active, disabled, loading, empty, error, and partial — some of the page loaded and some failed, each part saying which.
 - **Skeletons mirror the real layout** — the same boxes in the same places — so nothing jumps when data arrives; every component that waits on data has its `<Component>Skeleton` (`design-system`).
 - **An empty state says what belongs here and the next step**, and a first-run empty state differs from "no results for this filter".
-- **Errors say what happened and what to do**, beside the thing that failed. The words are `copywriting`'s.
+- **Errors say what happened and what to do**, beside the thing that failed. The words are `product-copy`'s.
 
 ## Motion
 
 - **Motion explains** — what changed, where it came from — and never decorates; short (a couple of hundred milliseconds), eased, from the system's duration tokens.
 - **Animate `transform` and `opacity`**, never layout properties, and never `transition: all`.
-- **Respect `prefers-reduced-motion`:** non-essential motion is removed or reduced to a fade (`accessibility`).
+- **Respect `prefers-reduced-motion`:** non-essential motion is removed or reduced to a fade (`web-accessibility`).
 
 ## Defaults to choose deliberately
 
@@ -115,4 +115,4 @@ Each of these is fine when it carries information and a tell of a template when 
 
 **This skill sets the rules and never writes an audit report.** An audit of this area is `/frontend-audit`, written from its own template. Run it rather than writing a report from here.
 
-Tokens and theming `tailwind` · the system, tiers and skeletons `design-system` · building a reusable component `reusables` · markup `semantic-html` · contrast, focus and motion rules `accessibility` · the logo and icons `logos-and-icons` · checking in the running app `next-dev-loop` (official) · the audit `frontend-audit`.
+Tokens and theming `tailwind` · the system, tiers and skeletons `design-system` · building a reusable component `reusables` · markup `semantic-html` · contrast, focus and motion rules `web-accessibility` · the logo and icons `logos-and-icons` · checking in the running app `next-dev-loop` (official) · the audit `frontend-audit`.

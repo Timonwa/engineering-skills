@@ -6,7 +6,7 @@ description: >-
 
 # Semantic HTML
 
-Pick the element that says what the content **is**, then style it. Semantic markup is what assistive technology, search engines, browser features (reader mode, autofill, translation) and the next developer all read; `<div>` and `<span>` are style hooks with no meaning, used only when nothing better fits. This skill owns element choice and structure; how things look, take focus and announce is `accessibility`'s.
+Pick the element that says what the content **is**, then style it. Semantic markup is what assistive technology, search engines, browser features (reader mode, autofill, translation) and the next developer all read; `<div>` and `<span>` are style hooks with no meaning, used only when nothing better fits. This skill owns element choice and structure; how things look, take focus and announce is `web-accessibility`'s.
 
 ## Project specifics first
 
@@ -41,7 +41,7 @@ Before applying this skill, read the project's root `AGENTS.md`, the `AGENTS.md`
 | The result of a calculation                                  | `<output>`                                        | `<span>`                     |
 
 - **A `<span>` never contains a `<span>`.** HTML allows it, but it's always a sign the content has structure the markup isn't saying: make the pieces siblings, or use the element the content is.
-- **A link or a button, by what happens.** Going somewhere — a new URL, another page, a section of this one, a filter "pill" that changes the URL — is a link. Changing something here — submitting, opening, toggling, deleting — is a button. A pill row that navigates is a `<nav>` of links with the current one marked (`accessibility`), never toggle buttons or tabs. The exceptions keep their own patterns even when their state is in the URL: tabs that switch panels on the same page are a tab list, and a control that opens a dialog or drawer is a button (`react` keeps their state in the URL).
+- **A link or a button, by what happens.** Going somewhere — a new URL, another page, a section of this one, a filter "pill" that changes the URL — is a link. Changing something here — submitting, opening, toggling, deleting — is a button. A pill row that navigates is a `<nav>` of links with the current one marked (`web-accessibility`), never toggle buttons or tabs. The exceptions keep their own patterns even when their state is in the URL: tabs that switch panels on the same page are a tab list, and a control that opens a dialog or drawer is a button (`react` keeps their state in the URL).
 - **Layout never justifies a `<div>`.** A `<ul>`, `<dl>`, `<section>` or `<nav>` can be the flex or grid container itself.
 
 ## Structure
@@ -81,24 +81,24 @@ Rows of data someone would scan across, compare or sort are a `<table>`: a `<cap
 - **Every `<button>` states its `type`.** A button inside a form submits by default, so anything that isn't the submit is `type="button"`.
 - **A form that changes data is a `<form>`** with an action — a Server Action in Next.js (`nextjs`) — so Enter submits it and it works before scripts load.
 
-How labels are read, and how errors are shown and announced, is `accessibility`'s.
+How labels are read, and how errors are shown and announced, is `web-accessibility`'s.
 
 ## Dialogs and disclosure
 
 - **A dialog is `<dialog>`**, opened with `showModal()` for a modal (the browser handles the top layer, `::backdrop`, Escape and inertness) or `show()` for a non-modal one. A lighter popup with no backdrop — a menu, a tooltip-like panel — uses the `popover` attribute.
 - **Content that opens and closes is `<details>` and `<summary>`**; `name` on several `<details>` makes an exclusive accordion. A custom component only when the design needs what they can't do.
-- Focus behaviour, return focus and live announcements are `accessibility`'s; a reusable dialog's API is `reusables`'.
+- Focus behaviour, return focus and live announcements are `web-accessibility`'s; a reusable dialog's API is `reusables`'.
 
 ## Media
 
-- **Every `<img>` has `alt`**; what it says is `accessibility`'s. It also has `width` and `height` (or an aspect ratio in CSS) so the page doesn't shift as it loads, and `srcset` with `sizes` for responsive sources; `<picture>` only to switch formats or crops.
+- **Every `<img>` has `alt`**; what it says is `web-accessibility`'s. It also has `width` and `height` (or an aspect ratio in CSS) so the page doesn't shift as it loads, and `srcset` with `sizes` for responsive sources; `<picture>` only to switch formats or crops.
 - **Images below the fold load lazily (`loading="lazy"`); the largest image in view never does** — it loads eagerly with `fetchpriority="high"`. In Next.js that's `next/image` with `loading="eager"` or `fetchPriority="high"` (`priority` is deprecated from Next 16) — `nextjs`.
 - **An `<iframe>` has a `title`** naming what it holds (a map, a video), and a table too wide for the screen sits in a scroll container that's labelled and reachable by keyboard (`tabindex="0"`, `role="region"`, `aria-label`).
 - **Video and audio** have `controls`, a `poster` for video, and a `<track kind="captions">`; nothing autoplays with sound.
 
 ## The document
 
-`<!doctype html>`; `<html lang>` with the page's language; `<meta charset="utf-8">`; a viewport meta of `width=device-width, initial-scale=1` that never limits zoom; a unique `<title>`. In Next.js the framework writes most of these from the root layout and the Metadata API (`nextjs`, `seo-aeo-geo`).
+`<!doctype html>`; `<html lang>` with the page's language; `<meta charset="utf-8">`; a viewport meta of `width=device-width, initial-scale=1` that never limits zoom; a unique `<title>`. In Next.js the framework writes most of these from the root layout and the Metadata API (`nextjs`, `site-seo-aeo-geo`).
 
 ## In React and Tailwind
 
@@ -114,4 +114,4 @@ How labels are read, and how errors are shown and announced, is `accessibility`'
 
 **This skill sets the rules and never writes an audit report.** An audit of this area is `/accessibility-audit`, written from its own template. Run it rather than writing a report from here.
 
-Focus, keyboard, contrast, ARIA states and announcements `accessibility` · a reusable component's API and focus handling `reusables` · Tailwind and `sr-only` `tailwind` · images, forms and metadata in Next.js `nextjs` · titles and structured data `seo-aeo-geo` · form schemas `schemas-and-contracts` · the review `accessibility-audit`.
+Focus, keyboard, contrast, ARIA states and announcements `web-accessibility` · a reusable component's API and focus handling `reusables` · Tailwind and `sr-only` `tailwind` · images, forms and metadata in Next.js `nextjs` · titles and structured data `site-seo-aeo-geo` · form schemas `schemas-and-contracts` · the review `accessibility-audit`.

@@ -1,5 +1,5 @@
 ---
-name: content-audit
+name: site-content-audit
 description: >-
   A command. Copy audit of an app, its emails or a diff, against the project's own voice, word list and banned words and the plain-language standards (GOV.UK, NN/g, WCAG) — point-first writing, marketing claims and calls to action, buttons and links, form labels and errors, empty, success and loading states, sentence case and mechanics, accessible words and alt text, translation-safe strings, and each transactional email's sender, subject, preheader and body. Verifies each finding and writes a prioritized report.
 argument-hint: "[phase] [path]"
@@ -10,9 +10,9 @@ disallowed-tools: Edit, NotebookEdit
 
 **The user usually runs this by name, and an agent can run it too when the work needs this check. It writes a report and changes no copy; fixing a finding is a separate request.**
 
-An **audit of every word a product shows** — website pages, help articles, app and admin screens, forms, buttons, errors, dialogs, empty states, notifications and the emails it sends — for an app or a specific diff/PR. Each finding is verified against the real string before it lands in a phase-aware, scored report at `_reports/content-audit.md`.
+An **audit of every word a product shows** — website pages, help articles, app and admin screens, forms, buttons, errors, dialogs, empty states, notifications and the emails it sends — for an app or a specific diff/PR. Each finding is verified against the real string before it lands in a phase-aware, scored report at `_reports/site-content-audit.md`.
 
-> **Self-contained** — every check is spelled out below, so it runs with no other skill installed. It mirrors **`copywriting`** and the words side of **`emails`**, which are the fix targets when installed. The project's voice is the yardstick: this audit reports where copy departs from the voice, word list and banned words the project records, and never imposes a voice of its own.
+> **Self-contained** — every check is spelled out below, so it runs with no other skill installed. It mirrors **`product-copy`** and the words side of **`emails`**, which are the fix targets when installed. The project's voice is the yardstick: this audit reports where copy departs from the voice, word list and banned words the project records, and never imposes a voice of its own.
 
 ## Project specifics first
 
@@ -34,11 +34,11 @@ Before applying this skill, read the project's root `AGENTS.md`, the `AGENTS.md`
 
 1. **Resolve phase** — the phase argument if given; else the audit phase in `AGENTS.md`; else `production`.
 2. **Load the voice** — the project's brand voice, word list, banned words, recorded formats (dates, times, money) and feature docs. Without a recorded voice, use the baseline below and say so in the report's scope line.
-3. **Load the previous report** — if `_reports/content-audit.md` exists, read it, but still run every check against the source. Use it only to keep the ID of each finding still present (status `UNRESOLVED`), carry its `WON'T FIX` findings forward unchanged — never re-raised as new findings — drop its `FIXED` findings and any no longer present, continue ID numbering from its highest ID, and take its scores for the score-change row. First run → mark all `NEW`.
+3. **Load the previous report** — if `_reports/site-content-audit.md` exists, read it, but still run every check against the source. Use it only to keep the ID of each finding still present (status `UNRESOLVED`), carry its `WON'T FIX` findings forward unchanged — never re-raised as new findings — drop its `FIXED` findings and any no longer present, continue ID numbering from its highest ID, and take its scores for the score-change row. First run → mark all `NEW`.
 4. **Collect the copy** — components and pages, message or translation files, MDX and help articles, metadata titles and descriptions, schema error messages that reach the screen, toasts, server errors shown to people, and email templates with their subject, preheader and plain-text part. Read strings as rendered: JSX splits sentences across expressions.
 5. **Run the checklist** (below), collecting findings with `file:line` evidence and the current text.
 6. **Verify** each candidate — the string reaches a reader as quoted; the word list or a recorded exception doesn't allow it; a claim is checked against the feature docs. A claim the docs can't settle is "needs confirmation".
-7. **Write the report** to `_reports/content-audit.md` — overwriting the whole file, so no resolved history accumulates — and post the **chat summary**. Each fix gives the current text, the proposed text and the rule; never edit copy. Never commit or push without explicit approval.
+7. **Write the report** to `_reports/site-content-audit.md` — overwriting the whole file, so no resolved history accumulates — and post the **chat summary**. Each fix gives the current text, the proposed text and the rule; never edit copy. Never commit or push without explicit approval.
 
 ### Severity
 
@@ -51,11 +51,11 @@ Findings are ordered worst-first in the report.
 
 ### Report format
 
-Write to `_reports/content-audit.md` in the format in [references/report-format.md](references/report-format.md): the header line, the score change with its one Overall row, the findings table with its status legend and one section per finding, the scorecard and phase-tiered action items.
+Write to `_reports/site-content-audit.md` in the format in [references/report-format.md](references/report-format.md): the header line, the score change with its one Overall row, the findings table with its status legend and one section per finding, the scorecard and phase-tiered action items.
 
 ### Output
 
-- **Full report** → `_reports/content-audit.md`, overwriting the prior run.
+- **Full report** → `_reports/site-content-audit.md`, overwriting the prior run.
 - **Chat summary** → the overall `<X>/10` (with Δ vs last run), a severity count (C / H / M / L), the top findings worst-first (id · severity · one-line · `file:line`), and the report path. Note any "needs confirmation" items.
 
 **Report-only** — this audit recommends rewrites in the report; it never modifies copy.

@@ -1,5 +1,5 @@
 ---
-name: copywriting
+name: product-copy
 description: >-
   Writing and reviewing every piece of a product's copy — the website, help articles, the app and its admin panel — in the project's own voice, word list and banned words: voice and tone by moment and reader, writing for the web, marketing pages, buttons and links, forms and errors, empty, success and loading states, mechanics, accessible words, copy that survives translation, and a review process. Use when writing, reviewing or updating any user-facing text.
 ---
@@ -110,6 +110,6 @@ Even a one-language product writes copy that won't break when another arrives: s
 
 ## Related skills
 
-**This skill sets the rules and never writes an audit report.** An audit of this area is `/content-audit`, written from its own template. Run it rather than writing a report from here.
+**This skill sets the rules and never writes an audit report.** An audit of this area is `/site-content-audit`, written from its own template. Run it rather than writing a report from here.
 
-Emails `emails` · visual identity `design-system` · logos `logos-and-icons` · accessible names and errors in markup `accessibility`, `semantic-html` · form errors in code `schemas-and-contracts` · page titles and metadata `seo-aeo-geo` · shared components take their copy through props `reusables`.
+Emails `emails` · visual identity `design-system` · logos `logos-and-icons` · accessible names and errors in markup `web-accessibility`, `semantic-html` · form errors in code `schemas-and-contracts` · page titles and metadata `site-seo-aeo-geo` · shared components take their copy through props `reusables`.
