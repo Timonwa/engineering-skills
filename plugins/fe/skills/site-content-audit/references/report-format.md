@@ -1,6 +1,6 @@
 # Content audit — report format
 
-Write to `_reports/content-audit.md`, with one Overall row in the score change:
+Write to `_reports/site-content-audit.md`, with one Overall row in the score change:
 
 ```
 # Content audit — <app/scope>

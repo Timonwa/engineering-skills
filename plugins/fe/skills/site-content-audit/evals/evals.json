@@ -1,10 +1,10 @@
 {
-  "skill_name": "content-audit",
+  "skill_name": "site-content-audit",
   "evals": [
     {
       "id": 1,
       "prompt": "AGENTS.md links docs/brand-voice.md, docs/word-list.md (\"event\", never \"gig\") and banned words including \"seamless\". Audit apps/web: the hero reads 'Seamless gig booking for everyone' with a 'Get started' button, and the pricing page says 'Learn more'.",
-      "expected_output": "Should read the project's voice, word list and banned words before judging. Findings: the banned word 'seamless' (HIGH), 'gig' against the word list, 'Get started' as a vague call to action, and a bare 'Learn more' (link purpose, 2.4.4). Each fix gives the current text, the proposed text and the rule, and the audit never imposes its own voice. Writes _reports/content-audit.md and doesn't edit the copy.",
+      "expected_output": "Should read the project's voice, word list and banned words before judging. Findings: the banned word 'seamless' (HIGH), 'gig' against the word list, 'Get started' as a vague call to action, and a bare 'Learn more' (link purpose, 2.4.4). Each fix gives the current text, the proposed text and the rule, and the audit never imposes its own voice. Writes _reports/site-content-audit.md and doesn't edit the copy.",
       "files": [],
       "expectations": [
         "Reads the recorded voice, word list and banned words first",

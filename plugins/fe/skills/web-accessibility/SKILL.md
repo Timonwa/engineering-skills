@@ -1,5 +1,5 @@
 ---
-name: accessibility
+name: web-accessibility
 description: >-
   Building UI that meets WCAG 2.2 AA beyond the markup — text alternatives, contrast checked on the tokens in both themes, reflow and zoom, keyboard and focus (order, visibility, dialogs, skip link, not obscured), target size, pointer and motion, labels, errors people see, accessible sign-in, ARIA states and live regions, and the gates that verify it: lint, Storybook axe at error, keyboard stories and screen-reader passes. Use when building or reviewing any interactive UI, a form, a dialog or a colour token.
 ---
@@ -52,7 +52,7 @@ Before applying this skill, read the project's root `AGENTS.md`, the `AGENTS.md`
 ## Understandable
 
 - **The page's language is set (3.1.1)** on `<html lang>`, and passages in another language carry their own `lang` (3.1.2). Brand names and codes that mustn't be machine-translated take `translate="no"`.
-- **Every page has a title that says what it is (2.4.2)**, unique per page (`seo-aeo-geo`).
+- **Every page has a title that says what it is (2.4.2)**, unique per page (`site-seo-aeo-geo`).
 - **Labels and instructions (3.3.2)** are visible and stay visible — a placeholder is a hint, never the label; required fields say so in text.
 - **Errors (3.3.1, 3.3.3)** are named in text, say how to fix them, sit beside their field (`aria-describedby`, `aria-invalid`), and are **seen**: a summary near the submit button, or the page scrolls to and focuses the first invalid field.
 - **Legal, financial and data-changing submissions (3.3.4)** can be reviewed, corrected or undone; leaving a form with unsaved changes asks first.
@@ -89,4 +89,4 @@ Browser snippets for checking a rendered page — unlabelled inputs, small targe
 
 **This skill sets the rules and never writes an audit report.** An audit of this area is `/accessibility-audit`, written from its own template. Run it rather than writing a report from here.
 
-Element choice, headings, labels and landmarks `semantic-html` · colour tokens and contrast pairs `design-system`, `tailwind` · component behaviour and focus management `reusables` · keyboard and axe stories `storybook` · route announcements and titles `nextjs`, `seo-aeo-geo` · sign-in `auth` · end-to-end checks `testing` · the review `accessibility-audit`.
+Element choice, headings, labels and landmarks `semantic-html` · colour tokens and contrast pairs `design-system`, `tailwind` · component behaviour and focus management `reusables` · keyboard and axe stories `storybook` · route announcements and titles `nextjs`, `site-seo-aeo-geo` · sign-in `auth` · end-to-end checks `testing` · the review `accessibility-audit`.

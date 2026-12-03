@@ -6,7 +6,7 @@ description: >-
 
 # Transactional email
 
-The API sends every email the product owes someone — a receipt, a sign-in link, an alert — through the project's own provider, from code that can be tested and previewed. A send never decides whether the work that caused it succeeds, never reaches an address that bounced or complained, and never goes twice. What the email says is `emails`'; this skill is how it gets there.
+The API sends every email the product owes someone — a receipt, a sign-in link, an alert — through the project's own provider, from code that can be tested and previewed. A send never decides whether the work that caused it succeeds, never reaches an address that bounced or complained, and never goes twice. What the email says is `email-copy`'; this skill is how it gets there.
 
 ## Project specifics first
 
@@ -59,7 +59,7 @@ From [Gmail's sender guidelines](https://support.google.com/a/answer/81126) and 
 - **Every user value is HTML-escaped** in the template — names, event titles, messages relayed between people — and a link built from user input is an `http(s)` URL checked with the safe URL schema (`schemas-and-contracts`).
 - **Layout tables carry `role="presentation"`**, and the HTML stays under about 100 KB — Gmail clips longer messages, unsubscribe link and all.
 - **Header values are stripped of line breaks** — a subject or display name containing `\r\n` can inject headers.
-- **HTML that survives mail clients:** a table layout about 600 px wide, inline styles, live text rather than images of text, `alt` on every meaningful image, `lang` on the root, and buttons made of text. Accessibility checks are `accessibility`'s.
+- **HTML that survives mail clients:** a table layout about 600 px wide, inline styles, live text rather than images of text, `alt` on every meaningful image, `lang` on the root, and buttons made of text. Accessibility checks are `web-accessibility`'s.
 - **A plain-text part** beside the HTML (`multipart/alternative`), generated from the same content.
 - **A preheader** — the hidden first line inboxes show beside the subject — set on purpose, or the inbox fills it with the first text it finds.
 - **Images are PNG or JPEG on absolute HTTPS URLs**, with `width` and `height`; no SVG, which major clients don't render. Logos sit on a solid plate, never an added outline, so they show on light and dark backgrounds (`logos-and-icons`).
@@ -92,6 +92,6 @@ From [Gmail's sender guidelines](https://support.google.com/a/answer/81126) and 
 
 ## Related skills
 
-**This skill sets the rules and never writes an audit report.** An audit of this area is `/api-audit` and `/content-audit`, each written from its own template. Run it rather than writing a report from here.
+**This skill sets the rules and never writes an audit report.** An audit of this area is `/api-audit` and `/site-content-audit`, each written from its own template. Run it rather than writing a report from here.
 
-Auth links and which emails auth sends `auth` · per-recipient budgets `rate-limiting` · claims `redis` · provider webhooks `api-architecture` · tokens and per-tier constants `env` · the safe URL schema `schemas-and-contracts` · the fetch mock `testing` · email accessibility `accessibility` · what the email says `emails` · its voice `copywriting`.
+Auth links and which emails auth sends `auth` · per-recipient budgets `rate-limiting` · claims `redis` · provider webhooks `api-architecture` · tokens and per-tier constants `env` · the safe URL schema `schemas-and-contracts` · the fetch mock `testing` · email accessibility `web-accessibility` · what the email says `email-copy` · its voice `product-copy`.

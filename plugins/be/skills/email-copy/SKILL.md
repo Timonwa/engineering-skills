@@ -1,12 +1,12 @@
 ---
-name: emails
+name: email-copy
 description: >-
   Writing and reviewing the transactional emails a product sends — sign-in and security, receipts, alerts and reminders — so each is opened, understood and acted on: one job and one action, a recognisable sender, the subject, preheader and first sentence, what happened then what to do, security and money emails, phishing-safe links, accessible structure, and a review process. Use when writing or reviewing an email's words; sending it is `transactional-email`'s.
 ---
 
 # Emails
 
-An email exists to get one thing done: the reader opens it, understands it in seconds, and does the one thing it asks — confirms an address, secures an account, checks a payment, comes back to finish something. Every rule below serves that. The words follow `copywriting` — the project's voice, word list and banned words, plain English, sentence case, no "please". This skill adds what's particular to email; providers, deliverability, unsubscribe and templates in code are `transactional-email`'s.
+An email exists to get one thing done: the reader opens it, understands it in seconds, and does the one thing it asks — confirms an address, secures an account, checks a payment, comes back to finish something. Every rule below serves that. The words follow `product-copy` — the project's voice, word list and banned words, plain English, sentence case, no "please". This skill adds what's particular to email; providers, deliverability, unsubscribe and templates in code are `transactional-email`'s.
 
 ## Project specifics first
 
@@ -41,7 +41,7 @@ Before applying this skill, read the project's root `AGENTS.md`, the `AGENTS.md`
 - **Money emails** lead with the amount, in the account's currency, and what it's for.
 - **Reminders** say what's coming, when, in the reader's time zone, and what to bring or do.
 - **Facts sit in one panel** — amounts, dates, the device, the reference — laid out the same in every email.
-- **Tone follows the moment** (`copywriting`): plain and calm for security and money, warm for a first success, gentle for anything sad.
+- **Tone follows the moment** (`product-copy`): plain and calm for security and money, warm for a first success, gentle for anything sad.
 
 ## Never look like phishing
 
@@ -56,19 +56,19 @@ Before applying this skill, read the project's root `AGENTS.md`, the `AGENTS.md`
 - **Buttons built from text**, never images, with a label that makes sense on its own, and the same link in text below for clients that drop styles ([Litmus](https://www.litmus.com/blog/a-guide-to-bulletproof-buttons-in-email-design)).
 - **Alt text on every meaningful image** and empty alt on decoration; no animated images in place of information.
 - **The plain-text part says the same thing**, links written out — some readers and clients see only that (`transactional-email`).
-- **Dates and times** in the project's formats (`copywriting`), with the time zone when it matters.
+- **Dates and times** in the project's formats (`product-copy`), with the time zone when it matters.
 
 ## Reviewing an email
 
 1. Name its one job and its one action. If either takes more than a sentence, split it.
 2. Check every claim against the feature docs — price, limit, what ships.
 3. Read the From, subject, preheader and first sentence on their own: do they say what the email is and what to do?
-4. Apply `copywriting` to every word, and check the plain-text part matches.
+4. Apply `product-copy` to every word, and check the plain-text part matches.
 5. Report each change with the current text, the proposed text and the rule behind it; wait for approval before editing.
 6. Edit, run the email's tests, and preview it in light and dark mode. A real send to an inbox happens only with the owner's say-so (`transactional-email`).
 
 ## Related skills
 
-**This skill sets the rules and never writes an audit report.** An audit of this area is `/content-audit`, written from its own template. Run it rather than writing a report from here.
+**This skill sets the rules and never writes an audit report.** An audit of this area is `/site-content-audit`, written from its own template. Run it rather than writing a report from here.
 
-Sending, deliverability, unsubscribe, templates and previews `transactional-email` · voice, word list and mechanics `copywriting` · auth emails and what they link to `auth` · alt text and contrast `accessibility`.
+Sending, deliverability, unsubscribe, templates and previews `transactional-email` · voice, word list and mechanics `product-copy` · auth emails and what they link to `auth` · alt text and contrast `web-accessibility`.

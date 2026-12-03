@@ -23,7 +23,7 @@ Before applying this skill, read the project's root `AGENTS.md`, the `AGENTS.md`
 ## Components
 
 - **Self-contained and agnostic.** Everything it needs arrives as props; it works the same wherever it's dropped.
-- **It owns its behaviour.** Animation in and out, open and close, focus moving in and back, outside-click and Escape — the caller flips `open` and listens to `onOpenChange`, nothing more. Overlays build on the native `<dialog>` (`showModal()`) and the `popover` attribute, which put them in the top layer — no portal, no z-index fight — and handle Escape and, for a modal, the inert page (`semantic-html`, `accessibility`). A dialog stays mounted through its exit transition (`@starting-style` and `transition-behavior: allow-discrete` animate the native one). Behaviour two components share becomes a hook (`useMountTransition`, `useDismiss`).
+- **It owns its behaviour.** Animation in and out, open and close, focus moving in and back, outside-click and Escape — the caller flips `open` and listens to `onOpenChange`, nothing more. Overlays build on the native `<dialog>` (`showModal()`) and the `popover` attribute, which put them in the top layer — no portal, no z-index fight — and handle Escape and, for a modal, the inert page (`semantic-html`, `web-accessibility`). A dialog stays mounted through its exit transition (`@starting-style` and `transition-behavior: allow-discrete` animate the native one). Behaviour two components share becomes a hook (`useMountTransition`, `useDismiss`).
 - **The native element's props pass through.** Props extend the element's own (`ComponentPropsWithRef<"button">`) and spread onto it, so every attribute, handler, `aria-*` and `ref` reaches the element; `className` is merged last with `cn()`, so the caller's classes win (`tailwind`). A component that also needs the element itself (to move focus) merges its own ref with the caller's in a ref callback.
 - **A button that is a link** takes `asChild` (or a `render` prop): the component's styling and behaviour land on the child the caller passes — a `<Link>` — instead of rendering a second element. Never a button wrapping a link.
 - **Variants, sizes and radii come from the design scales** — `variant`, `size`, `radius`, `tone`, using the scale's words — as plain class maps applied with `cn()`. A difference the system already names is a prop value, never a second component (`design-system`).
@@ -33,7 +33,7 @@ Before applying this skill, read the project's root `AGENTS.md`, the `AGENTS.md`
 - **Styling hooks:** state and parts are exposed as `data-state="open"`, `data-disabled`, `data-slot="header"`, so a caller can style them without a new prop.
 - **A region given nothing renders nothing.** An optional header, footer or actions slot with no content leaves no empty wrapper behind — no stray padding, border or landmark.
 - **Its skeleton uses the same shell.** `<CardSkeleton>` renders the card's own frame at the same size with placeholders inside, so loading never shifts the layout (`design-system`).
-- **Accessible as shipped** — the right element, roles and states, keyboard paths and focus handling are part of done, not a caller's job (`semantic-html`, `accessibility`).
+- **Accessible as shipped** — the right element, roles and states, keyboard paths and focus handling are part of done, not a caller's job (`semantic-html`, `web-accessibility`).
 
 ## Composition
 
@@ -79,4 +79,4 @@ Components inside one app may use that app's hooks and data; only the shared lay
 
 **This skill sets the rules and never writes an audit report.** An audit of this area is `/frontend-audit`, written from its own template. Run it rather than writing a report from here.
 
-Tiers, tokens and drift `design-system` · where files live `code-structure` · `cn()` and tokens `tailwind` · React practice `react` · markup `semantic-html` · keyboard, focus and names `accessibility` · stories `storybook` · names `naming` · types `typescript` · the audits `frontend-audit`, `storybook-audit`.
+Tiers, tokens and drift `design-system` · where files live `code-structure` · `cn()` and tokens `tailwind` · React practice `react` · markup `semantic-html` · keyboard, focus and names `web-accessibility` · stories `storybook` · names `naming` · types `typescript` · the audits `frontend-audit`, `storybook-audit`.

@@ -61,7 +61,7 @@ Receiving webhooks is the main checklist's; this is sending them, against the [S
 
 ## Email sending
 
-What an email says is `emails`'; this is how it's sent, against [Gmail's](https://support.google.com/a/answer/81126) and [Yahoo's](https://senders.yahooinc.com/best-practices/) sender requirements.
+What an email says is `email-copy`'; this is how it's sent, against [Gmail's](https://support.google.com/a/answer/81126) and [Yahoo's](https://senders.yahooinc.com/best-practices/) sender requirements.
 
 - **Transactional and marketing mail are separate** — providers, or at least streams and subdomains — and each purpose has its own sender, with a reply-to a person reads on anything someone might answer.
 - **SPF and DKIM on every sending domain, and DMARC published and aligned with the From domain** (`p=none` with reports to start). Gmail and Yahoo require all three of bulk senders, and a spam rate under 0.3% (Gmail recommends under 0.1%). DNS isn't in the repo: mark it "needs confirmation" with the records to check, unless the project records them.

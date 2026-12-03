@@ -12,7 +12,7 @@ disallowed-tools: Edit, NotebookEdit
 
 A **red-team SEO, AEO and GEO audit** of an app or a specific diff/PR. It is **self-contained** — every check is spelled out inline, so it runs a full review with zero other skills installed — and each finding is verified against the real code before it lands in a phase-aware, scored report at `_reports/seo-aeo-geo-audit.md`.
 
-> **Self-contained** — every check is spelled out below, so it runs with no other skill installed. It mirrors **`seo-aeo-geo`**, with **`nextjs`** and **`semantic-html`** where they meet it; those are the fix targets when installed. A check that lives in a search console rather than the code is marked "needs confirmation", never scored from code.
+> **Self-contained** — every check is spelled out below, so it runs with no other skill installed. It mirrors **`site-seo-aeo-geo`**, with **`nextjs`** and **`semantic-html`** where they meet it; those are the fix targets when installed. A check that lives in a search console rather than the code is marked "needs confirmation", never scored from code.
 
 ## Project specifics first
 
@@ -106,7 +106,7 @@ Every run produces two things:
 
 ## Checklist
 
-First scope it: which apps are **indexable** (a marketing site, a help centre) and which are never indexed (a dashboard, an admin panel, an API) — the app's site config should say. Never-indexed apps get only the noindex checks. Then audit in priority order — crawlable and indexable before on-page work matters — against `seo-aeo-geo` as the fix target if installed.
+First scope it: which apps are **indexable** (a marketing site, a help centre) and which are never indexed (a dashboard, an admin panel, an API) — the app's site config should say. Never-indexed apps get only the noindex checks. Then audit in priority order — crawlable and indexable before on-page work matters — against `site-seo-aeo-geo` as the fix target if installed.
 
 > **JS-rendered schema caveat.** `curl`, `fetch` and `WebFetch` don't run scripts, so JSON-LD injected on the client is invisible to them. Check the source and the rendered page before reporting "no structured data".
 

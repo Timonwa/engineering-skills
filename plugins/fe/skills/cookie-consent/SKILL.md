@@ -54,7 +54,7 @@ Before applying this skill, read the project's root `AGENTS.md`, the `AGENTS.md`
 
 ## Accessibility
 
-The banner is a dialog on first paint: reachable by keyboard from the first Tab, announced to screen readers, with a visible focus ring on every control. The choices panel traps focus while open, closes on Esc and returns focus to what opened it. After theming, contrast holds in light and dark (text 4.5:1, controls 3:1). Full method `accessibility`.
+The banner is a dialog on first paint: reachable by keyboard from the first Tab, announced to screen readers, with a visible focus ring on every control. The choices panel traps focus while open, closes on Esc and returns focus to what opened it. After theming, contrast holds in light and dark (text 4.5:1, controls 3:1). Full method `web-accessibility`.
 
 ## Theming and the CSP
 
@@ -71,4 +71,4 @@ The banner is a dialog on first paint: reachable by keyboard from the first Tab,
 
 **This skill sets the rules and never writes an audit report.** An audit of this area is `/security-audit`, written from its own template. Run it rather than writing a report from here.
 
-The CSP, embeds and third-party scripts `frontend-security` · loading scripts and client boundaries `nextjs` · overlay accessibility `accessibility` · the shape of the consent-record route `api-architecture` · banner copy `copywriting` · shared components `reusables`.
+The CSP, embeds and third-party scripts `frontend-security` · loading scripts and client boundaries `nextjs` · overlay accessibility `web-accessibility` · the shape of the consent-record route `api-architecture` · banner copy `product-copy` · shared components `reusables`.
