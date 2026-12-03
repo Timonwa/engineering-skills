@@ -48,13 +48,18 @@ Agent skills that help developers build, review and ship web apps on Next.js, Re
 
 ```shell
 npx skills add Timonwa/engineering-skills
+npx skills add vercel/turborepo --skill turborepo
+npx skills add vercel/next.js --skill next-dev-loop next-cache-components-adoption next-cache-components-optimizer
+npx skills add firebase/agent-skills --skill firebase-app-hosting-basics firebase-security-rules-auditor extension-to-functions-codebase
+npx skills add upstash/skills --skill upstash-ratelimit-js
+npx skills add cloudinary-devs/skills --skill cloudinary-transformations cloudinary-docs
 ```
 
-[`npx skills`](https://github.com/vercel-labs/skills) asks which skills to install and which agents to install them for, and installs them in the current project. Add `-g` to install them for every project. To get the latest changes, run `npx skills update`.
+The first line installs these skills. The others install the [official skills](#official-skills) they build on, from each maker's own repository, so you get the makers' updates directly. `npx skills` can't install one repository's skills from another, so they're separate lines.
+
+[`npx skills`](https://github.com/vercel-labs/skills) asks which skills to install and which agents to install them for, and installs them in the current project. Add `-g` to each line to install them for every project. To get the latest changes, run `npx skills update`.
 
 Without Node, copy the folders inside `plugins/eng/skills/`, `plugins/fe/skills/` and `plugins/be/skills/` into `.agents/skills/` in your project, or `~/.agents/skills/` for every project. Many agents read that folder. For the rest, use the skills folder your agent's docs name.
-
-The [official skills](#official-skills) these build on aren't included. Install the ones you need from their makers' repositories, such as `npx skills add vercel/turborepo --skill turborepo`.
 
 ### Claude app (web or desktop)
 
